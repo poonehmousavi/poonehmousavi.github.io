@@ -1,0 +1,5 @@
+# Holiday / break notice at the top of "Upcoming talks" on the RG page.
+# Set show: false to hide it again.
+show: true
+title: "Happy holidays! 🎄"
+text: "We're taking a short break for the holiday season. The Conversational AI Reading Group will be back in February 2027 with a new lineup of speakers. Stay tuned!"

@@ -304,3 +304,26 @@ body .upcoming{animation-delay:.12s}body .archive-head,body .filters{animation-d
 
 /* Past talks: abstract / bio / papers boxes use the full width, like upcoming talks */
 .talk .abs{max-width:none}
+
+/* Holiday / break notice on the RG page (_data/notice.yaml) */
+.holiday{position:relative;overflow:hidden;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;margin-top:20px;padding:24px 26px;border-radius:16px;border:1px solid var(--rule);background:linear-gradient(120deg,var(--wash),var(--coral-w) 55%,var(--amber-w))}
+.holiday h3{font:400 30px/1.15 var(--display);margin:0 0 6px}
+.holiday p{margin:0;max-width:62ch}
+.holiday .holiday-small{margin-top:10px;font-size:14px;color:var(--muted)}
+.bells{display:flex;gap:0;font-size:40px;line-height:1}
+.bell{display:inline-block;transform-origin:50% 8%;animation:ring 2.8s ease-in-out infinite}
+.bell.b2{animation-delay:.35s;margin-left:-6px}
+@keyframes ring{0%,55%,100%{transform:rotate(0)}10%{transform:rotate(16deg)}20%{transform:rotate(-14deg)}30%{transform:rotate(10deg)}40%{transform:rotate(-6deg)}48%{transform:rotate(3deg)}}
+.snow{position:absolute;inset:0;pointer-events:none}
+.snow i{position:absolute;top:-24px;font-style:normal;color:var(--sky);opacity:.75;animation:fall 9s linear infinite}
+.snow i:nth-child(1){left:6%;animation-delay:0s;font-size:14px}
+.snow i:nth-child(2){left:18%;animation-delay:3.2s;font-size:11px}
+.snow i:nth-child(3){left:33%;animation-delay:6.1s;font-size:16px}
+.snow i:nth-child(4){left:49%;animation-delay:1.5s;font-size:12px}
+.snow i:nth-child(5){left:63%;animation-delay:4.4s;font-size:15px}
+.snow i:nth-child(6){left:76%;animation-delay:7.3s;font-size:11px}
+.snow i:nth-child(7){left:88%;animation-delay:2.4s;font-size:14px}
+.snow i:nth-child(8){left:95%;animation-delay:5.6s;font-size:12px}
+@keyframes fall{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(240px) rotate(180deg)}}
+.holiday-text{position:relative;z-index:1}
+@media (max-width:560px){.holiday{grid-template-columns:minmax(0,1fr);padding:20px}.bells{font-size:32px}}

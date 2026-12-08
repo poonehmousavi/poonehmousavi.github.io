@@ -32,6 +32,17 @@ description: Weekly talks on speech, audio and conversational AI. Thursdays 11:0
     <div class="archive-head" style="margin-top:40px">
       <h2>🎙️ Upcoming talks</h2>
     </div>
+    {% if site.data.notice.show %}
+    <div class="holiday" role="status">
+      <div class="bells" aria-hidden="true"><span class="bell">🔔</span><span class="bell b2">🔔</span></div>
+      <div class="holiday-text">
+        <h3>{{ site.data.notice.title }}</h3>
+        <p>{{ site.data.notice.text }}</p>
+        <p class="holiday-small"><a href="https://forms.gle/sUAkfCdfpMwPWiT27">Get email updates</a> to hear first when we're back, and catch up on past talks on <a href="https://www.youtube.com/@CONVAI_RG">YouTube</a>.</p>
+      </div>
+      <div class="snow" aria-hidden="true"><i>❄</i><i>❅</i><i>❆</i><i>❄</i><i>❅</i><i>❆</i><i>❄</i><i>❅</i></div>
+    </div>
+    {% endif %}
     <div class="up-list">
       {% assign colors = "teal,violet,coral,amber,sky" | split: "," %}
       {% for t in site.data.upcoming.talks %}
@@ -52,8 +63,7 @@ description: Weekly talks on speech, audio and conversational AI. Thursdays 11:0
         </div>
       </article>
       {% else %}
-      <p class="empty">The next speakers will be announced soon. <a href="https://forms.gle/sUAkfCdfpMwPWiT27">Get email updates</a> to hear first.</p>
-      {% endfor %}
+      {% unless site.data.notice.show %}<p class="empty">The next speakers will be announced soon. <a href="https://forms.gle/sUAkfCdfpMwPWiT27">Get email updates</a> to hear first.</p>{% endunless %}      {% endfor %}
     </div>
   </section>
 
