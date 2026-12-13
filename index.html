@@ -38,9 +38,14 @@ title: Home
         <a class="btn ghost" data-c="violet" href="{{ site.data.main_info.google_scholar }}"><i class="fa-solid fa-graduation-cap"></i> Google Scholar</a>
       </div>
       <a class="callout" href="{{ site.baseurl }}/rg.html" style="color:inherit;text-decoration:none">
-        <img src="{{ site.baseurl }}/assets/profile-pics/rg_logo2.png" alt="">
-        <div><b>Conversational AI Reading Group</b><span>Back on October 8! Weekly talks on speech and conversational AI, Thursdays at 11:00 ET, open to all.</span></div>
+        <img src="{{ site.baseurl }}/assets/profile-pics/{% if site.data.notice.show %}rg_logo_holiday.png{% else %}rg_logo2.png{% endif %}" alt="ConvAI Reading Group logo">
+        {% if site.data.notice.show %}
+        <div><b>Conversational AI Reading Group 🎄</b><span>We're taking a short break for the holiday season. We will be back in February 2027 with new speakers!</span></div>
+        <span class="btn ghost">Visit ConvAI RG →</span>
+        {% else %}
+        <div><b>Conversational AI Reading Group</b><span>Weekly talks on speech and conversational AI, Thursdays at 11:00 ET, open to all.</span></div>
         <span class="btn ghost">See talks →</span>
+        {% endif %}
       </a>
     </section>
 
